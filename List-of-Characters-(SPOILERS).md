@@ -11,7 +11,7 @@ Are you really sure?
 Alright, here it is.
 <br><br><br><br><br><br><br>
 
-## The Arses
+## The Arses (Enemy team)
 - OE (Original Eli)
 - ITC (Isaac the Crap)
 - SM (Stupid Mom) (made up)
@@ -26,7 +26,8 @@ Alright, here it is.
 - JW (Jane Wanker)
 - TB (Tiger Bitch)
 
-## The Failure Force
+## The Failure Force (Your team)
 - F (Failure) (you) (made up)
 - RW (Random Wanker) (your ally) (made up)
 - PB (Patricia Bitchius) (made up)
+- Chief (made up) (chief of the failure police force)
